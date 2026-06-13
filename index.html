@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notis Pautan Kelas</title>
+    <style>
+        /* BMW Carbon Black & Professional Palette */
+        :root {
+            --bmw-black: #0B1015;
+            --bmw-dark-blue: #111823;
+            --bmw-accent: #1C69D8; /* BMW Electric Blue Accent */
+            --text-light: #F4F6F9;
+            --text-muted: #8A99AD;
+            --border-color: #233143;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bmw-black);
+            color: var(--text-light);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            padding: 20px;
+            box-sizing: border-box;
+        }
+
+        /* Card Container */
+        .notice-container {
+            background: linear-gradient(135deg, var(--bmw-dark-blue) 0%, var(--bmw-black) 100%);
+            border: 1px solid var(--border-color);
+            border-top: 4px solid var(--bmw-accent);
+            padding: 40px;
+            border-radius: 8px;
+            max-width: 550px;
+            width: 100%;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+            text-align: center;
+        }
+
+        /* Warning Header */
+        .notice-header {
+            color: #FF5252; /* Soft red untuk alert yang professional */
+            font-size: 1.4rem;
+            font-weight: 700;
+            letter-spacing: 2px;
+            margin-bottom: 25px;
+            text-transform: uppercase;
+        }
+
+        /* Main Message */
+        .notice-body {
+            font-size: 1.1rem;
+            line-height: 1.7;
+            color: var(--text-light);
+            margin-bottom: 30px;
+            text-align: justify;
+        }
+
+        .highlight {
+            color: #FFD700; /* Warna emas/kuning lembut untuk tarikh penting */
+            font-weight: 600;
+        }
+
+        /* Button Style */
+        .btn-singkatan {
+            background-color: transparent;
+            color: var(--text-light);
+            border: 2px solid var(--border-color);
+            padding: 12px 24px;
+            font-size: 0.95rem;
+            font-weight: 600;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .btn-singkatan:hover {
+            background-color: var(--bmw-accent);
+            border-color: var(--bmw-accent);
+            box-shadow: 0 0 15px rgba(28, 105, 216, 0.4);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="notice-container">
+        <div class="notice-header">
+            TAKE NOTE!!!!!.....
+        </div>
+        <div class="notice-body">
+            The class links are inactive. Please visit this link again on <span class="highlight">Sunday (14 JUN 2026), 12.00 PM</span>. 
+            You may need to look at the 'SINGKATAN NAMA TEMPAT' button to know the full name of classes available. 
+            Ask other students before hand where is the class or do walk around the college to find those classes.
+        </div>
+        
+        <button class="btn-singkatan" id="btnSingkatan">
+            SINGKATAN NAMA TEMPAT
+        </button>
+    </div>
+
+    <script>
+        // JavaScript untuk fungsi butang
+        document.getElementById('btnSingkatan').addEventListener('click', function() {
+            // Anda boleh tukar fungsi ini untuk membuka modal atau pautan lain kelak
+            alert("Fungsi senarai 'SINGKATAN NAMA TEMPAT' akan dipaparkan di sini.");
+        });
+    </script>
+
+</body>
+</html>
